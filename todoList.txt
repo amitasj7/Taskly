@@ -1,0 +1,64 @@
+# Todo App Feature Roadmap
+
+- **Due dates & reminders**
+  - Add date/time picker per task
+  - Show overdue styling
+  - Save timestamp in localStorage
+  - Use Notifications API + setTimeout for reminders while app is open
+
+- **Priority & labels (tags)**
+  - Add priorit dropdown and tag input
+  - Allow filtering and sorting by priority or tag
+  - Store as `task.meta { priority, tags: [] }`
+
+- **Search, filter, sort**
+  - Add search box
+  - Filters: all / active / done
+  - Sorting: by date, priority, or custom order
+
+- **Drag-and-drop reorder (persistent)**
+  - Use HTML5 Drag & Drop or a small library
+  - Save order index in localStorage
+
+- **Subtasks / checklist**
+  - Each task contains an array of subtasks with their own done state
+  - Show progress bar
+  - Add expand/collapse toggle in UI
+
+- **Recurring tasks**
+  - Add recurrence rules (daily/weekly/monthly)
+  - Compute next due date automatically when a task is completed
+  - Save recurrence rule with the task
+  - Run small scheduler on load
+
+- **Import / Export JSON**
+  - Export all tasks to a JSON file
+  - Import JSON to replace or merge tasks
+  - Useful for backup or moving between devices
+
+- **Dark mode / theme support**
+  - Add CSS variables for theme customization
+  - Provide a theme toggle button
+  - Persist user preference in localStorage
+
+- **Keyboard shortcuts & accessibility**
+  - Shortcuts:  
+    - `n` = new task  
+    - `j/k` = navigate tasks  
+    - `Enter` = toggle done  
+    - `Del` = delete task  
+  - Add ARIA attributes for screen reader support
+
+- **Calendar / timeline view**
+  - Display tasks on a calendar based on due dates
+  - Provide basic month/week view
+  - Option to integrate a simple calendar library
+
+- **Pomodoro timer integration**
+  - Add a 25/5 minute timer per task with start/pause options
+  - Track time spent on tasks
+  - Save session counts in localStorage
+
+- **Sync option (opt-in)**
+  - Provide optional sync with external services like GitHub Gist, Google Drive, or a simple backend
+  - Keep core functionality running on localStorage even without sync
